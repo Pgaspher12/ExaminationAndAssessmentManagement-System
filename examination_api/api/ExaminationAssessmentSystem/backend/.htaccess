@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(database\.php|bootstrap\.php)$">
+  Require all denied
+</FilesMatch>
